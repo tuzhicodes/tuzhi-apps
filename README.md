@@ -1,59 +1,110 @@
+<div align="center">
+
 # TuZhi Store
 
-**TuZhi Codes** official app store — this is where all of our official apps live, straight from us, no third parties in between.
+### Official apps by TuZhi Codes — nothing else.
 
-Every app released here is built and tested by the TuZhi Codes team. No modded APKs, no copy-paste repos, no ad junk. Just clean, official builds.
+[![Latest Release](https://img.shields.io/github/v/release/tuzhicodes/tuzhi-apps?style=for-the-badge&label=latest&color=2ea043)](https://github.com/tuzhicodes/tuzhi-apps/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/tuzhicodes/tuzhi-apps/total?style=for-the-badge&color=1f6feb)](https://github.com/tuzhicodes/tuzhi-apps/releases)
+[![Platform](https://img.shields.io/badge/platform-Android-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#)
 
----
+**Clean builds. Official releases. Zero drama.**
 
-## How to spot an official app
-
-This is the most important part, so read it carefully:
-
-- **Only apps with a blue tick (✔) right after "TuZhi Codes" in the name are real.**
-- Anything without the blue tick — even if it says "TuZhi" in the name or copies our logo — is **fake** and not ours.
-- Don't trust any "TuZhi" app from another source or another link.
-
-Our original builds only come from this repo and our official channels. We are not responsible for apps downloaded from anywhere else.
+</div>
 
 ---
 
-## What you'll find here
+## Welcome
 
-- **Official releases** — the latest version of every TuZhi Codes app
-- **Clean APKs** — nothing extra, ready to install
-- **Regular updates** — new versions land here first
+This is the official home of **TuZhi Codes** apps.
+
+Every release here is built, checked and shipped by our own team. No modded APKs, no random re-uploads, no ad-filled clones. If it isn't released here, it isn't ours.
+
+---
+
+## How to recognise an official app
+
+We keep this simple, because fake copies are everywhere.
+
+> **Blue tick (✔) right after "TuZhi Codes" = real.**
+> **No blue tick = fake, every single time.**
+
+- The name must read **TuZhi Codes ✔** with the tick right after our name.
+- A copied logo, a similar name, or "TuZhi" written somewhere doesn't count.
+- Our builds come **only** from this repository and our official channels.
+- If you downloaded a "TuZhi" app from anywhere else, treat it as fake and remove it.
+
+We can't vouch for apps that don't come from here.
 
 ---
 
 ## Download
 
-Available now:
+Grab the latest build from the **[Releases page](https://github.com/tuzhicodes/tuzhi-apps/releases/latest)**.
 
-| App | Version | File |
-|-----|---------|------|
-| **TuZhi Store** | v1.0.1 | [`TuZhiStore-v1.0.1.apk`](./TuZhiStore-v1.0.1.apk) |
+| App | Version | Size | Direct download |
+| --- | --- | --- | --- |
+| **TuZhi Store** | v1.0.1 | ~22 MB | [Download APK](https://github.com/tuzhicodes/tuzhi-apps/releases/download/v1.0.1/TuZhiStore-v1.0.1.apk) |
 
-Download the APK and install it on your phone. If Play Protect shows a warning, choose "Install anyway" — that's normal for apps installed outside the Play Store.
-
----
-
-## A small request
-
-This is an open source project and we put our heart into it. If you like what we do:
-
-- Tell your friends, but share the **right link**
-- Only recommend apps with the blue tick
-- Found a bug or something off? Open an issue
+After downloading, open the file on your phone and install it.
 
 ---
 
-## Note
+## Installation
 
-TuZhi Store and all official apps are built and maintained by **TuZhi Codes**.
+1. Download the APK from the link above.
+2. If Android asks, allow **"Install unknown apps"** for your browser or file manager.
+3. Open the APK and tap **Install**.
+4. If Play Protect shows a warning, tap **More details → Install anyway**.
+
+> Play Protect warns about apps distributed outside the Play Store — that's normal for direct APK downloads, not a sign of anything wrong.
+
+---
+
+## What's new in v1.0.1
+
+- First public release of **TuZhi Store**
+- Fresh, fast and clean interface
+- Built for everyday use, no bloat included
+
+Full changelog is on the [Releases page](https://github.com/tuzhicodes/tuzhi-apps/releases).
+
+---
+
+## Questions people ask
+
+**Is this really from TuZhi Codes?**
+Yes. Check for the blue tick after the TuZhi Codes name, and make sure the download comes from this repo.
+
+**Why isn't it on the Play Store?**
+We ship directly to you. No middlemen, no waiting for approvals.
+
+**Why does Play Protect show a warning?**
+Because the APK isn't from the Play Store. Tap "Install anyway" if you trust the source — which, if you're here, you do.
+
+**Someone sent me a "TuZhi" app, is it real?**
+Check the name for the blue tick. No tick, no trust.
+
+---
+
+## Stay safe
+
+- Only download from this repository's **Releases** section.
+- Share the official link, not random APK files.
+- Report fake apps or impersonators by opening an issue.
+
+---
+
+## Contributing
+
+Found a bug or something that feels off? Open an [issue](https://github.com/tuzhicodes/tuzhi-apps/issues) with as much detail as you can. This is an open source project and every report helps.
+
+---
+
+<div align="center">
 
 **Blue tick = Real. Everything else = fake.**
 
----
-
 Made with ❤️ by **TuZhi Codes**
+
+</div>
